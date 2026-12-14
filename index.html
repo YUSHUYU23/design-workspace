@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="设计工作台是一座保存在本机的设计档案馆，用于陈列绘画、小说、摄影、视频、原创音乐、建筑与景观作品。"
+    />
+    <meta name="theme-color" content="#f3f5f7" />
+    <title>设计工作台</title>
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="boot-screen" aria-live="polite">
+        <img src="icon.svg" alt="" />
+        <strong>正在打开设计档案馆</strong>
+        <span>读取本机档案与作品索引…</span>
+      </div>
+    </div>
+    <div id="modalRoot"></div>
+    <div id="toastRoot" aria-live="polite" aria-atomic="true"></div>
+    <input id="libraryImportInput" type="file" accept="application/json,.json" hidden />
+    <script src="app.js" defer></script>
+  </body>
+</html>
